@@ -44,8 +44,8 @@
 3.2.3 Performance ……………………………………………………………………………………………………………8 <br>
 # Chapter -1
 #  Introduction
-## 1.1 Purpose ## 
-### Grocery Shop Management System is based on a concept of making grocery orders from
+## 1.1 Purpose 
+Grocery Shop Management System is based on a concept of making grocery orders from
 customers to providers. The purpose of this system is basically connect the providers and
 customers in a large platform where provider can increase their sell so fast and customers can
 buy their desire product from home which will also consume time and make the life easier. On
@@ -53,4 +53,4 @@ a web-based marketplace, each small business receives a greater exposure, than w
 operating alone, which in turn provides a greater opportunity for increased sales. Besides,
 customers also wants many option before buying any product and want to order from home. So
 eventually, providers can reach to the bigger number of customers and customers can reach to
-a big number of grocery shops as well through this platform instantly from anywhere.### 
+a big number of grocery shops as well through this platform instantly from anywhere.
