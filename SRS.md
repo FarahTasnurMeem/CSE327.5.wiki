@@ -129,7 +129,7 @@ confirmation.
 6. Shop owners can get a view of customer’s bio before delivery.
 7. Shop owners can log out.
 ## 2.3.3: As a Customer
-## User story
+## User story <br>
 <b> Customer: </b> I am a customer. I want to do some online grocery shopping. 
 <b>As a user: </b>
 I want to log in with my personal email for shopping. I want full access on my personal
