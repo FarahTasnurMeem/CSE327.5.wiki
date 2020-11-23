@@ -12,8 +12,8 @@ Group- 10 <br>
  North South University, <br>
  22 November 2020 <br>
  
-##CONTENT
- 1 Introduction <br>
+#CONTENT <br>
+1 Introduction <br>
 1.1 Purpose ……………………………………………………………………………………………………………………………2  <br>
 1.2 Intended Audience …………………………………………………………………………………………………2  <br>
 1.3 Intended Use ………………………………………………………………………………………………………………2 <br>
@@ -56,8 +56,8 @@ eventually, providers can reach to the bigger number of customers and customers 
 a big number of grocery shops as well through this platform instantly from anywhere.
 ## 1.2 Intended Audience
 Our intended Audience is: <br>
-•*  Providers <br>
-•*  Customers  <br>
+• Providers <br>
+• Customers  <br>
 ## 1.3 Intended Use
 This website is intended for the customer who are willing to buy product through online want
 many alternatives and want to save their time as well. Also for the providers who have grocery
@@ -70,4 +70,15 @@ login, select products, quantity and proceed towards confirm order. After confir
 grocery provider will get a notification of order and he will start going to customers location
 with the grocery container(vehicle). Payment method will be cash on delivery. This website will
 give the companies a greater exposure to their products.
+# Chapter 2
+#  Overall Description 
+ ## 2.1 User Classes and Characteristics <br>
+There will be three types of users in the system there are Admins, Shop owners and customers.
+First of all, the admin will have control and knowledge over the entire system. They can directly
+monitor the customer’s tasks and shipowner’s tasks and also approve requests and products.
+They can add and remove products as well. The shop owner got access to the shop information
+and has privilege to update it as well. The shop owner will be able to see shops current order
+request and can accept and cancel the request and also, they can see all order done information.
+Along with ordering food stuff online, the customers can view their personal information and
+update it in need. They can view which orders are pending and which are received.
 
