@@ -1,16 +1,16 @@
 ##  Software Requirements Specification
-             for  
-  Portable Online Grocery shop <br>
-  Prepared by <br>
- Farah Tasnur meem (1811152642) <br>
- Nur Ur Rahman (1512264042) <br>
- Sayeem Mahmud( 1611231042)  <br>
- Section-5 <br>
- Group- 10 <br>
- Software Engineering (CSE327) <br>
- Md. Musfique Anwar <br>
- North South University, <br>
- 22 November 2020 <br>
+   ##           for  
+##   Portable Online Grocery shop <br>
+##   Prepared by <br>
+##  Farah Tasnur meem (1811152642) <br>
+##  Nur Ur Rahman (1512264042) <br>
+##  Sayeem Mahmud( 1611231042)  <br>
+##  Section-5 <br>
+##  Group- 10 <br>
+##  Software Engineering (CSE327) <br>
+ ## Md. Musfique Anwar <br>
+##  North South University, <br>
+ ## 22 November 2020 <br>
  
 ###CONTENT
  1 Introduction
