@@ -1,7 +1,7 @@
-### Software Requirements Specification
-              for  
- Portable Online Grocery shop <br>
- Prepared by <br>
+#  Software Requirements Specification
+      #         for  
+#  Portable Online Grocery shop <br>
+ # Prepared by <br>
  Farah Tasnur meem (1811152642) <br>
  Nur Ur Rahman (1512264042) <br>
  Sayeem Mahmud( 1611231042)  <br>
