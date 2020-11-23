@@ -55,6 +55,19 @@ customers also wants many option before buying any product and want to order fro
 eventually, providers can reach to the bigger number of customers and customers can reach to
 a big number of grocery shops as well through this platform instantly from anywhere.
 ## 1.2 Intended Audience
-Our intended Audience is:
-•*  Providers
-•*  Customers 
+Our intended Audience is: <br>
+•*  Providers <br>
+•*  Customers  <br>
+## 1.3 Intended Use
+This website is intended for the customer who are willing to buy product through online want
+many alternatives and want to save their time as well. Also for the providers who have grocery
+shop and who are willing to increase their sale or gain more market exposure. The rest of the
+SRS contains every details required for the software to work effectively. 
+## 1.4 Product Scope
+Grocery Shop Management System is a single platform for different grocery shops to enhance
+their sale. Different grocery shop will offer their products. In this application the customer can
+login, select products, quantity and proceed towards confirm order. After confirming the order
+grocery provider will get a notification of order and he will start going to customers location
+with the grocery container(vehicle). Payment method will be cash on delivery. This website will
+give the companies a greater exposure to their products.
+
