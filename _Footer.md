@@ -41,8 +41,8 @@ Software Requirements Specification
 3.2.1 Security Requirements ……………………………………………………………………………………..7
 3.2.2 Ethical Requirements ……………………………………………………………………………………….8
 3.2.3 Performance ………………………………………………………………………………………………
- Chapter -1
- Introduction
+Chapter -1
+Introduction
 1.1 Purpose
 Grocery Shop Management System is based on a concept of making grocery orders from
 customers to providers. The purpose of this system is basically connect the providers and
@@ -69,9 +69,9 @@ login, select products, quantity and proceed towards confirm order. After confir
 grocery provider will get a notification of order and he will start going to customers location
 with the grocery container(vehicle). Payment method will be cash on delivery.This website will
 give the companies a greater exposure to their products.
- 
- Chapter 2
- Overall Description
+  
+Chapter 2
+Overall Description
 2.1 User Classes and Characteristics
 There will be three types of users in the system there are Admins, Shop owners and customers.
 First of all, the admin will have control and knowledge over the entire system. They can directly
