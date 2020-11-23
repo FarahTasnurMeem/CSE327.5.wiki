@@ -1,5 +1,5 @@
 ## Software Requirements Specification
-           for  
+          ## for  
 ##   Portable Online Grocery shop <br>
   Prepared by <br>
  Farah Tasnur meem (1811152642) <br>
@@ -12,7 +12,7 @@ Group- 10 <br>
  North South University, <br>
  22 November 2020 <br>
  
-#CONTENT <br>
+# CONTENT 
 1 Introduction <br>
 1.1 Purpose ……………………………………………………………………………………………………………………………2  <br>
 1.2 Intended Audience …………………………………………………………………………………………………2  <br>
