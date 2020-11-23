@@ -135,14 +135,31 @@ confirmation.
 I want to log in with my personal email for shopping. I want full access on my personal
 information. I want to see the orders received and orders running. I want to order food online
 easily from available grocery store in my area. I want to log out thereby.
-Confirmation/Acceptance criteria:
+## Confirmation/Acceptance criteria:
 1. Customers can log in with their email and password.
 2. Customers can see their personal information.
 3. Customers can update their personal information.
 4. Customers can see which orders are running and which are received5
 5. Customers can give orders from their available grocery store in their area by using
 the provided shop code.
-6. Customers can log out.
+6. Customers can log out. <br>
+
+## 2.4 Operating Environment
+Operating environment for the online grocery shopping is listed below:
+• Distributed database: MySQL
+• Operating system: Windows/ Linux/ MAC
+• Back-end: Php
+• Front-end: HTML, CSS, JavaScript
+## 2.5 Constraints:
+The user needs to log in/resister first with an personal email and password of their own.A
+computer or a smart phone device will be needed to access the site.
+## 2.6 Assumptions
+As online grocery shopping will be a web based platform, so a good internet connection will be
+required to access the website. It will be assumed that the users will possess good internet
+connectivity. Also, it is assumed that the user is familiar with the usage of smartphone as smart
+phone access will be needed. Users will have to register using email address, so it is assumed
+that the will have one. The user interface will be in Basic English, so it is assumed that the user
+will have basic knowledge of English.
 
 
 
