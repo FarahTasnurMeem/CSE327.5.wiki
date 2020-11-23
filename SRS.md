@@ -161,6 +161,29 @@ phone access will be needed. Users will have to register using email address, so
 that the will have one. The user interface will be in Basic English, so it is assumed that the user
 will have basic knowledge of English.
 
+# Chapter 3
+## Requirements
+## 3.1 Functional Requirements
+## 3.1.1 User Registration
+There shall be two different options in the homepage: Registration, and Login. To log into the system or
+buy any goods from the system, A user must finish his or her registration first.
+Initial Requirement
+The user both shop owner and customer must provide the first name, last name, email address, user name
+retype password and password. Furthermore, the user must confirm their email and password.
+Nevertheless, if there have many usernames in one name, then the user needs to change his or her
+username. The registration information is stored on the database and in future the user will be logged in
+by providing email and password.
+## Confirmation
+There should be a few confirmation or pop up notification in the page. For example,
+Success – registered account and refer to login page.
+• Registration completed successfully.
+Failure – display message:
+• “Email address in wrong format”
+• “Your passwords did not match, please try again”
+• "Please give your email first"
+• "You did not submit your password"
+• "You should choose your username”
+ “This user name is already exists ” <br>
 
 
 
