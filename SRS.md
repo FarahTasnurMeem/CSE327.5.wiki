@@ -112,7 +112,38 @@ Maintain their activity through this site.  <br>
 •Admin can see his/her own profile.
  •Admin can see anyone’s profile info.
  •Admin are fixed by the authorities with a user mail and password they can
- Manage the whole website.
+ Manage the whole website. <br>
+## 2.3.2 Shop Owner: <br>
+## User Story <br>
+I am a small portable grocery shop owner who wants to sell grocery products. <br>
+## As a user: <br>
+I want to log in with personal email and to serve regular goods to nearer area customer.The
+products will be served on reasonable price within short time carrying by portable van. <br>
+Confirmation/Acceptance criteria: <br>
+1. Shop owner can sign up and get access to log in with their email and password.
+2. Shop owners can get access to see their personal information.
+3. Shop owners can update his information and stock daily after having correct password
+confirmation. 
+4. Shop owners can get payment through payment method
+5. Shop owners can get a view of his delivery done and running list with reviews.
+6. Shop owners can get a view of customer’s bio before delivery.
+7. Shop owners can log out.
+## 2.3.3: As a Customer
+## User story
+<b> Customer: </b> I am a customer. I want to do some online grocery shopping. 
+<b>As a user: </b>
+I want to log in with my personal email for shopping. I want full access on my personal
+information. I want to see the orders received and orders running. I want to order food online
+easily from available grocery store in my area. I want to log out thereby.
+Confirmation/Acceptance criteria:
+1. Customers can log in with their email and password.
+2. Customers can see their personal information.
+3. Customers can update their personal information.
+4. Customers can see which orders are running and which are received5
+5. Customers can give orders from their available grocery store in their area by using
+the provided shop code.
+6. Customers can log out.
+
 
 
 
