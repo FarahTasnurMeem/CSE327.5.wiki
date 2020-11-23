@@ -71,7 +71,7 @@ grocery provider will get a notification of order and he will start going to cus
 with the grocery container(vehicle). Payment method will be cash on delivery. This website will
 give the companies a greater exposure to their products.
 # Chapter 2
-#  Overall Description 
+## Overall Description 
  ## 2.1 User Classes and Characteristics <br>
 There will be three types of users in the system there are Admins, Shop owners and customers.
 First of all, the admin will have control and knowledge over the entire system. They can directly
