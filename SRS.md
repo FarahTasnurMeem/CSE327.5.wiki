@@ -201,7 +201,7 @@ stocked out to the customer. The shop page will view shop details and products t
 shop owner will log in the shop page will show edit information, add product, edit product and remove
 product in his dashboard panel.
 ## 3.1.3 Product CRUD
-## Description
+<b> Description </b>
 Enabling the shop owners to add product to the platform is an essential function of the software. While
 doing so they should be given the opportunity to update and delete their products if necessary. That’s why
 we need a CRUD operation on the product entity.
@@ -212,18 +212,18 @@ and will view it to the user. Similar product to the searched product will be al
 not available than the page will pop out “Product not found” or “Shop not found”. Customer can give
 review after shopping.
 ## 3.1.5 Shop search
-## Description
+<b> Description </b>
 Customer can search nearer shop through searching with location then can get all the information of the
 shop.
 ## 3.1.6 Product Update
-## Description
+<b> Description </b>
 Shop owner can update his information including product stock with price at any time.
 <b>Operations</b>
 • Add Product
 • Remove Product
 • Update Quantity
-3.1.7 Customer Verification
-Description
+## 3.1.7 Customer Verification
+<b> Description <b>
 When to register as customer first, the customer register and can get access after within some seconds by
 admin. Whenever any transaction is going to take place involving this website, the shop owners must
 verify the customer. If the customer is not verified, there can be fraud usage.
@@ -233,13 +233,13 @@ a verification email or number to the customers contact number or email. As soon
 verified, the transaction can be completed.
 Stimulus/Response Sequences
 Both user customer/shop owner can get the order running, order done of their profile at a time and get the
-response instant.
+response instant. <br>
 ## 3.1.8 Admin View
 ## Description
 Admin can get the view of all transaction, profiles, reviews and information of both customer and shop.
 # 3.2 Non Functional Requirements
 ## 3.2.1 Security Requirements
-Security requirements of the system:
+<b> Security requirements of the system: </b>
 1. Encrypt users’ private information
 2. Encrypt payment information
 3. Showing the right content to the right audience. 
@@ -249,7 +249,7 @@ Security requirements of the system:
 2. Giving customers their deserved amount of points.
 3. Keeping customer purchase history private.
 ## 3.2.3 Performance
-Based on the performance the requirements of the system:
+<b>Based on the performance the requirements of the system: </b>
 1. Fast Response Time for User Login the average response time for user login after entering user name
 and password should be no more than 3 sec and the maximum response time should be 10 seconds.
 2. Maximum people should be able to concurrently visit the website.
