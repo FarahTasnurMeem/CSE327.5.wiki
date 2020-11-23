@@ -237,14 +237,14 @@ response instant.
 ## 3.1.8 Admin View
 ## Description
 Admin can get the view of all transaction, profiles, reviews and information of both customer and shop.
-## 3.2 Non Functional Requirements
+# 3.2 Non Functional Requirements
 ## 3.2.1 Security Requirements
 Security requirements of the system:
 1. Encrypt users’ private information
 2. Encrypt payment information
 3. Showing the right content to the right audience. 
 ## 3.2.2 Ethical Requirements
-## Ethical requirements of the system:
+<b> Ethical requirements of the system: </b>
 1. Giving all shop owners equal and fair chance to promote and sell their products.
 2. Giving customers their deserved amount of points.
 3. Keeping customer purchase history private.
