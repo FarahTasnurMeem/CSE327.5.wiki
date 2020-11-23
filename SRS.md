@@ -54,3 +54,7 @@ operating alone, which in turn provides a greater opportunity for increased sale
 customers also wants many option before buying any product and want to order from home. So
 eventually, providers can reach to the bigger number of customers and customers can reach to
 a big number of grocery shops as well through this platform instantly from anywhere.
+## 1.2 Intended Audience
+Our intended Audience is:
+•*  Providers
+•*  Customers 
