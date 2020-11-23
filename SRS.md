@@ -1,5 +1,5 @@
-## Software Requirements Specification
-          ## for  
+## Software Requirements Specification 
+## for  
 ##   Portable Online Grocery shop <br>
   Prepared by <br>
  Farah Tasnur meem (1811152642) <br>
