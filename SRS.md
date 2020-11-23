@@ -185,5 +185,71 @@ Failure – display message:
 • "You should choose your username”
  “This user name is already exists ” <br>
 
-
-
+## 3.1.2 Shop Registration & Shop Page
+The shop owner will have to register as user first, the user registration procedure in shown above and can
+get access after within some seconds by adimin. Once the user registration is done and logged in to the
+system then the shop will automatically registered including name .
+## Requirements & Description
+The user must provide his shop’s name, address, contact number and category of products that can be
+purchased from the shop. Moreover, the shop owner should provide shop license for security purposes.
+Once the registration is done the information will be stored in the data base and a shop page will be
+opened. Here, the user can add his product details, pictures, price and stock. The user (shop owner) can
+add multiple products and all the information will be stored in the database. This information can be
+edited and removed any time by the shop owner. Stock updates will have to be given by the owner
+regularly. Once a product stock finishes, the system will automatically show in the window the product is
+stocked out to the customer. The shop page will view shop details and products to the customer. When the
+shop owner will log in the shop page will show edit information, add product, edit product and remove
+product in his dashboard panel.
+## 3.1.3 Product CRUD
+## Description
+Enabling the shop owners to add product to the platform is an essential function of the software. While
+doing so they should be given the opportunity to update and delete their products if necessary. That’s why
+we need a CRUD operation on the product entity.
+## 3.1.4 Product Search
+There will be a search function in the homepage, where the user can search his desired product and shop,
+he wants to look at. The search function will take the input from user and filter out the product or shop
+and will view it to the user. Similar product to the searched product will be also shown. If any product is
+not available than the page will pop out “Product not found” or “Shop not found”. Customer can give
+review after shopping.
+## 3.1.5 Shop search
+## Description
+Customer can search nearer shop through searching with location then can get all the information of the
+shop.
+## 3.1.6 Product Update
+## Description
+Shop owner can update his information including product stock with price at any time.
+<b>Operations</b>
+• Add Product
+• Remove Product
+• Update Quantity
+3.1.7 Customer Verification
+Description
+When to register as customer first, the customer register and can get access after within some seconds by
+admin. Whenever any transaction is going to take place involving this website, the shop owners must
+verify the customer. If the customer is not verified, there can be fraud usage.
+Operation
+The shop owner will search for the customer profile. After finding them profile, the shop owner will send
+a verification email or number to the customers contact number or email. As soon as the customer is
+verified, the transaction can be completed.
+Stimulus/Response Sequences
+Both user customer/shop owner can get the order running, order done of their profile at a time and get the
+response instant.
+## 3.1.8 Admin View
+## Description
+Admin can get the view of all transaction, profiles, reviews and information of both customer and shop.
+## 3.2 Non Functional Requirements
+## 3.2.1 Security Requirements
+Security requirements of the system:
+1. Encrypt users’ private information
+2. Encrypt payment information
+3. Showing the right content to the right audience. 
+## 3.2.2 Ethical Requirements
+## Ethical requirements of the system:
+1. Giving all shop owners equal and fair chance to promote and sell their products.
+2. Giving customers their deserved amount of points.
+3. Keeping customer purchase history private.
+## 3.2.3 Performance
+Based on the performance the requirements of the system:
+1. Fast Response Time for User Login the average response time for user login after entering user name
+and password should be no more than 3 sec and the maximum response time should be 10 seconds.
+2. Maximum people should be able to concurrently visit the website.
