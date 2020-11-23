@@ -237,7 +237,7 @@ response instant. <br>
 ## 3.1.8 Admin View
 ## Description
 Admin can get the view of all transaction, profiles, reviews and information of both customer and shop.
-# 3.2 Non Functional Requirements
+##  3.2 Non Functional Requirements
 ## 3.2.1 Security Requirements
 <b> Security requirements of the system: </b>
 1. Encrypt users’ private information
