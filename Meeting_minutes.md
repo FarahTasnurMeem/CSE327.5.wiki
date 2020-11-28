@@ -6,8 +6,7 @@ Date/Location: 29 November 2020
 * Everyone should be able to use git, github wiki’s, Trello, Slack.
 ##  Decisions Needed
 ================
-##  * Decision about the programming language that the team will use
-in the project.
+##  * Decision about the programming language that the team will use in the project.
 * Decision about the tools/frameworks (for implementation
 purposes) that the team will use in the project.
 General Items <br>
