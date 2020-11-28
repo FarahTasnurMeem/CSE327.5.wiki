@@ -1,5 +1,5 @@
 # Meeting Agenda
-Date/Location: 25-June-2019 at 11:30 in SAC203
+Date/Location: 29 November 2020
 ## Information Updates/Reminders
 =============================
 * The next 6-8 weeks, we are going to work on a project.
